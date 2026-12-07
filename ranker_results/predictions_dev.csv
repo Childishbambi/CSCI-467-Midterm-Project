@@ -1,0 +1,421 @@
+season,round,raceName,driverName,constructorName,qualifying_position,grid,status,positionText,true_class,predicted_class
+2018,1,Australian Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,2,podium,podium
+2018,1,Australian Grand Prix,Kimi Räikkönen,Ferrari,2,2,Finished,3,podium,podium
+2018,1,Australian Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,1,podium,podium
+2018,1,Australian Grand Prix,Max Verstappen,Red Bull,4,4,Finished,6,top_ten,top_ten
+2018,1,Australian Grand Prix,Daniel Ricciardo,Red Bull,5,8,Finished,4,top_ten,top_ten
+2018,1,Australian Grand Prix,Kevin Magnussen,Haas F1 Team,6,5,Wheel,R,outside_top_ten,top_ten
+2018,1,Australian Grand Prix,Romain Grosjean,Haas F1 Team,7,6,Wheel,R,outside_top_ten,top_ten
+2018,1,Australian Grand Prix,Nico Hülkenberg,Renault,8,7,Finished,7,top_ten,top_ten
+2018,1,Australian Grand Prix,Carlos Sainz,Renault,9,9,Finished,10,top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Valtteri Bottas,Mercedes,10,15,Finished,8,top_ten,top_ten
+2018,1,Australian Grand Prix,Fernando Alonso,McLaren,11,10,Finished,5,top_ten,top_ten
+2018,1,Australian Grand Prix,Stoffel Vandoorne,McLaren,12,11,Finished,9,top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Sergio Pérez,Force India,13,12,Finished,11,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Lance Stroll,Williams,14,13,Finished,14,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Esteban Ocon,Force India,15,14,Finished,12,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Brendon Hartley,Toro Rosso,16,16,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Marcus Ericsson,Sauber,17,17,Steering,R,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Charles Leclerc,Sauber,18,18,Finished,13,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Sergey Sirotkin,Williams,19,19,Brakes,R,outside_top_ten,outside_top_ten
+2018,1,Australian Grand Prix,Pierre Gasly,Toro Rosso,20,20,Engine,R,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Sebastian Vettel,Ferrari,1,1,Finished,1,podium,podium
+2018,2,Bahrain Grand Prix,Kimi Räikkönen,Ferrari,2,2,Wheel,R,outside_top_ten,podium
+2018,2,Bahrain Grand Prix,Valtteri Bottas,Mercedes,3,3,Finished,2,podium,podium
+2018,2,Bahrain Grand Prix,Lewis Hamilton,Mercedes,4,9,Finished,3,podium,top_ten
+2018,2,Bahrain Grand Prix,Daniel Ricciardo,Red Bull,5,4,Electrical,R,outside_top_ten,top_ten
+2018,2,Bahrain Grand Prix,Pierre Gasly,Toro Rosso,6,5,Finished,4,top_ten,top_ten
+2018,2,Bahrain Grand Prix,Kevin Magnussen,Haas F1 Team,7,6,Finished,5,top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Nico Hülkenberg,Renault,8,7,Finished,6,top_ten,top_ten
+2018,2,Bahrain Grand Prix,Esteban Ocon,Force India,9,8,+1 Lap,10,top_ten,top_ten
+2018,2,Bahrain Grand Prix,Carlos Sainz,Renault,10,10,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Brendon Hartley,Toro Rosso,11,11,+1 Lap,17,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Sergio Pérez,Force India,12,12,+1 Lap,16,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Fernando Alonso,McLaren,13,13,+1 Lap,7,top_ten,top_ten
+2018,2,Bahrain Grand Prix,Stoffel Vandoorne,McLaren,14,14,+1 Lap,8,top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Max Verstappen,Red Bull,15,15,Puncture,R,outside_top_ten,top_ten
+2018,2,Bahrain Grand Prix,Romain Grosjean,Haas F1 Team,16,16,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Marcus Ericsson,Sauber,17,17,+1 Lap,9,top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Sergey Sirotkin,Williams,18,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Charles Leclerc,Sauber,19,19,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,2,Bahrain Grand Prix,Lance Stroll,Williams,20,20,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Sebastian Vettel,Ferrari,1,1,Finished,8,top_ten,podium
+2018,3,Chinese Grand Prix,Kimi Räikkönen,Ferrari,2,2,Finished,3,podium,podium
+2018,3,Chinese Grand Prix,Valtteri Bottas,Mercedes,3,3,Finished,2,podium,podium
+2018,3,Chinese Grand Prix,Lewis Hamilton,Mercedes,4,4,Finished,4,top_ten,top_ten
+2018,3,Chinese Grand Prix,Max Verstappen,Red Bull,5,5,Finished,5,top_ten,top_ten
+2018,3,Chinese Grand Prix,Daniel Ricciardo,Red Bull,6,6,Finished,1,podium,top_ten
+2018,3,Chinese Grand Prix,Nico Hülkenberg,Renault,7,7,Finished,6,top_ten,top_ten
+2018,3,Chinese Grand Prix,Sergio Pérez,Force India,8,8,Finished,12,outside_top_ten,top_ten
+2018,3,Chinese Grand Prix,Carlos Sainz,Renault,9,9,Finished,9,top_ten,top_ten
+2018,3,Chinese Grand Prix,Romain Grosjean,Haas F1 Team,10,10,Finished,17,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Kevin Magnussen,Haas F1 Team,11,11,Finished,10,top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Esteban Ocon,Force India,12,12,Finished,11,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Fernando Alonso,McLaren,13,13,Finished,7,top_ten,top_ten
+2018,3,Chinese Grand Prix,Stoffel Vandoorne,McLaren,14,14,Finished,13,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Brendon Hartley,Toro Rosso,15,15,Collision damage,20,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Sergey Sirotkin,Williams,16,16,Finished,15,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Pierre Gasly,Toro Rosso,17,17,Finished,18,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Lance Stroll,Williams,18,18,Finished,14,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Charles Leclerc,Sauber,19,19,Finished,19,outside_top_ten,outside_top_ten
+2018,3,Chinese Grand Prix,Marcus Ericsson,Sauber,20,20,Finished,16,outside_top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Sebastian Vettel,Ferrari,1,1,Finished,4,top_ten,podium
+2018,4,Azerbaijan Grand Prix,Lewis Hamilton,Mercedes,2,2,Finished,1,podium,podium
+2018,4,Azerbaijan Grand Prix,Valtteri Bottas,Mercedes,3,3,Puncture,R,outside_top_ten,podium
+2018,4,Azerbaijan Grand Prix,Daniel Ricciardo,Red Bull,4,4,Collision,R,outside_top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Max Verstappen,Red Bull,5,5,Collision,R,outside_top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Kimi Räikkönen,Ferrari,6,6,Finished,2,podium,top_ten
+2018,4,Azerbaijan Grand Prix,Esteban Ocon,Force India,7,7,Collision,R,outside_top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Sergio Pérez,Force India,8,8,Finished,3,podium,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Nico Hülkenberg,Renault,9,14,Accident,R,outside_top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Carlos Sainz,Renault,10,9,Finished,5,top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Lance Stroll,Williams,11,10,Finished,8,top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Sergey Sirotkin,Williams,12,11,Collision,R,outside_top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Fernando Alonso,McLaren,13,12,Finished,7,top_ten,top_ten
+2018,4,Azerbaijan Grand Prix,Charles Leclerc,Sauber,14,13,Finished,6,top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Kevin Magnussen,Haas F1 Team,15,15,Finished,13,outside_top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Stoffel Vandoorne,McLaren,16,16,Finished,9,top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Pierre Gasly,Toro Rosso,17,17,Finished,12,outside_top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Marcus Ericsson,Sauber,18,18,Finished,11,outside_top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Brendon Hartley,Toro Rosso,19,19,Finished,10,top_ten,outside_top_ten
+2018,4,Azerbaijan Grand Prix,Romain Grosjean,Haas F1 Team,20,20,Accident,R,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,5,Spanish Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,2,podium,podium
+2018,5,Spanish Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,4,top_ten,podium
+2018,5,Spanish Grand Prix,Kimi Räikkönen,Ferrari,4,4,Turbo,R,outside_top_ten,top_ten
+2018,5,Spanish Grand Prix,Max Verstappen,Red Bull,5,5,Finished,3,podium,top_ten
+2018,5,Spanish Grand Prix,Daniel Ricciardo,Red Bull,6,6,Finished,5,top_ten,top_ten
+2018,5,Spanish Grand Prix,Kevin Magnussen,Haas F1 Team,7,7,+1 Lap,6,top_ten,top_ten
+2018,5,Spanish Grand Prix,Fernando Alonso,McLaren,8,8,+1 Lap,8,top_ten,top_ten
+2018,5,Spanish Grand Prix,Carlos Sainz,Renault,9,9,+1 Lap,7,top_ten,top_ten
+2018,5,Spanish Grand Prix,Romain Grosjean,Haas F1 Team,10,10,Collision,R,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Stoffel Vandoorne,McLaren,11,11,Gearbox,R,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Pierre Gasly,Toro Rosso,12,12,Collision,R,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Esteban Ocon,Force India,13,13,Oil leak,R,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Charles Leclerc,Sauber,14,14,+2 Laps,10,top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Sergio Pérez,Force India,15,15,+2 Laps,9,top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Nico Hülkenberg,Renault,16,16,Collision,R,outside_top_ten,top_ten
+2018,5,Spanish Grand Prix,Marcus Ericsson,Sauber,17,17,+2 Laps,13,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Sergey Sirotkin,Williams,18,19,+3 Laps,14,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Lance Stroll,Williams,19,18,+2 Laps,11,outside_top_ten,outside_top_ten
+2018,5,Spanish Grand Prix,Brendon Hartley,Toro Rosso,20,20,+2 Laps,12,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Daniel Ricciardo,Red Bull,1,1,Finished,1,podium,podium
+2018,6,Monaco Grand Prix,Sebastian Vettel,Ferrari,2,2,Finished,2,podium,podium
+2018,6,Monaco Grand Prix,Lewis Hamilton,Mercedes,3,3,Finished,3,podium,podium
+2018,6,Monaco Grand Prix,Kimi Räikkönen,Ferrari,4,4,Finished,4,top_ten,top_ten
+2018,6,Monaco Grand Prix,Valtteri Bottas,Mercedes,5,5,Finished,5,top_ten,top_ten
+2018,6,Monaco Grand Prix,Esteban Ocon,Force India,6,6,Finished,6,top_ten,top_ten
+2018,6,Monaco Grand Prix,Fernando Alonso,McLaren,7,7,Gearbox,R,outside_top_ten,top_ten
+2018,6,Monaco Grand Prix,Carlos Sainz,Renault,8,8,Finished,10,top_ten,top_ten
+2018,6,Monaco Grand Prix,Sergio Pérez,Force India,9,9,Finished,12,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Pierre Gasly,Toro Rosso,10,10,Finished,7,top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Nico Hülkenberg,Renault,11,11,Finished,8,top_ten,top_ten
+2018,6,Monaco Grand Prix,Stoffel Vandoorne,McLaren,12,12,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Sergey Sirotkin,Williams,13,13,+1 Lap,16,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Charles Leclerc,Sauber,14,14,Collision,R,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Romain Grosjean,Haas F1 Team,15,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Brendon Hartley,Toro Rosso,16,15,Collision,R,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Marcus Ericsson,Sauber,17,16,Finished,11,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Lance Stroll,Williams,18,17,+2 Laps,17,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Kevin Magnussen,Haas F1 Team,19,19,Finished,13,outside_top_ten,outside_top_ten
+2018,6,Monaco Grand Prix,Max Verstappen,Red Bull,20,20,Finished,9,top_ten,top_ten
+2018,7,Canadian Grand Prix,Sebastian Vettel,Ferrari,1,1,Finished,1,podium,podium
+2018,7,Canadian Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,2,podium,podium
+2018,7,Canadian Grand Prix,Max Verstappen,Red Bull,3,3,Finished,3,podium,podium
+2018,7,Canadian Grand Prix,Lewis Hamilton,Mercedes,4,4,Finished,5,top_ten,top_ten
+2018,7,Canadian Grand Prix,Kimi Räikkönen,Ferrari,5,5,Finished,6,top_ten,top_ten
+2018,7,Canadian Grand Prix,Daniel Ricciardo,Red Bull,6,6,Finished,4,top_ten,top_ten
+2018,7,Canadian Grand Prix,Nico Hülkenberg,Renault,7,7,+1 Lap,7,top_ten,top_ten
+2018,7,Canadian Grand Prix,Esteban Ocon,Force India,8,8,+1 Lap,9,top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Carlos Sainz,Renault,9,9,+1 Lap,8,top_ten,top_ten
+2018,7,Canadian Grand Prix,Sergio Pérez,Force India,10,10,+1 Lap,14,outside_top_ten,top_ten
+2018,7,Canadian Grand Prix,Kevin Magnussen,Haas F1 Team,11,11,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Brendon Hartley,Toro Rosso,12,12,Collision,R,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Charles Leclerc,Sauber,13,13,+1 Lap,10,top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Fernando Alonso,McLaren,14,14,Exhaust,R,outside_top_ten,top_ten
+2018,7,Canadian Grand Prix,Stoffel Vandoorne,McLaren,15,15,+2 Laps,16,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Pierre Gasly,Toro Rosso,16,16,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Lance Stroll,Williams,17,17,Collision,R,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Sergey Sirotkin,Williams,18,18,+2 Laps,17,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Marcus Ericsson,Sauber,19,19,+2 Laps,15,outside_top_ten,outside_top_ten
+2018,7,Canadian Grand Prix,Romain Grosjean,Haas F1 Team,20,20,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,8,French Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,7,top_ten,podium
+2018,8,French Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,5,top_ten,podium
+2018,8,French Grand Prix,Max Verstappen,Red Bull,4,4,Finished,2,podium,top_ten
+2018,8,French Grand Prix,Daniel Ricciardo,Red Bull,5,5,Finished,4,top_ten,top_ten
+2018,8,French Grand Prix,Kimi Räikkönen,Ferrari,6,6,Finished,3,podium,top_ten
+2018,8,French Grand Prix,Carlos Sainz,Renault,7,7,Finished,8,top_ten,top_ten
+2018,8,French Grand Prix,Charles Leclerc,Sauber,8,8,Finished,10,top_ten,top_ten
+2018,8,French Grand Prix,Kevin Magnussen,Haas F1 Team,9,9,Finished,6,top_ten,top_ten
+2018,8,French Grand Prix,Romain Grosjean,Haas F1 Team,10,10,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Esteban Ocon,Force India,11,11,Collision,R,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Nico Hülkenberg,Renault,12,12,Finished,9,top_ten,top_ten
+2018,8,French Grand Prix,Sergio Pérez,Force India,13,13,Engine,R,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Pierre Gasly,Toro Rosso,14,14,Collision,R,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Marcus Ericsson,Sauber,15,15,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Fernando Alonso,McLaren,16,16,Wheel,16,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Brendon Hartley,Toro Rosso,17,20,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Stoffel Vandoorne,McLaren,18,17,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Sergey Sirotkin,Williams,19,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,8,French Grand Prix,Lance Stroll,Williams,20,19,Puncture,17,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Valtteri Bottas,Mercedes,1,1,Hydraulics,R,outside_top_ten,podium
+2018,9,Austrian Grand Prix,Lewis Hamilton,Mercedes,2,2,Fuel pressure,R,outside_top_ten,podium
+2018,9,Austrian Grand Prix,Sebastian Vettel,Ferrari,3,6,Finished,3,podium,top_ten
+2018,9,Austrian Grand Prix,Kimi Räikkönen,Ferrari,4,3,Finished,2,podium,podium
+2018,9,Austrian Grand Prix,Max Verstappen,Red Bull,5,4,Finished,1,podium,top_ten
+2018,9,Austrian Grand Prix,Romain Grosjean,Haas F1 Team,6,5,+1 Lap,4,top_ten,top_ten
+2018,9,Austrian Grand Prix,Daniel Ricciardo,Red Bull,7,7,Exhaust,R,outside_top_ten,top_ten
+2018,9,Austrian Grand Prix,Kevin Magnussen,Haas F1 Team,8,8,+1 Lap,5,top_ten,top_ten
+2018,9,Austrian Grand Prix,Carlos Sainz,Renault,9,9,+1 Lap,12,outside_top_ten,top_ten
+2018,9,Austrian Grand Prix,Nico Hülkenberg,Renault,10,10,Engine,R,outside_top_ten,top_ten
+2018,9,Austrian Grand Prix,Esteban Ocon,Force India,11,11,+1 Lap,6,top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Pierre Gasly,Toro Rosso,12,12,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Charles Leclerc,Sauber,13,18,+1 Lap,9,top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Fernando Alonso,McLaren,14,13,+1 Lap,8,top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Lance Stroll,Williams,15,14,+2 Laps,14,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Stoffel Vandoorne,McLaren,16,15,Collision damage,15,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Sergio Pérez,Force India,17,16,+1 Lap,7,top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Sergey Sirotkin,Williams,18,17,+2 Laps,13,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Brendon Hartley,Toro Rosso,19,19,Hydraulics,R,outside_top_ten,outside_top_ten
+2018,9,Austrian Grand Prix,Marcus Ericsson,Sauber,20,20,+1 Lap,10,top_ten,outside_top_ten
+2018,10,British Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,2,podium,podium
+2018,10,British Grand Prix,Sebastian Vettel,Ferrari,2,2,Finished,1,podium,podium
+2018,10,British Grand Prix,Kimi Räikkönen,Ferrari,3,3,Finished,3,podium,podium
+2018,10,British Grand Prix,Valtteri Bottas,Mercedes,4,4,Finished,4,top_ten,top_ten
+2018,10,British Grand Prix,Max Verstappen,Red Bull,5,5,Brakes,R,outside_top_ten,top_ten
+2018,10,British Grand Prix,Daniel Ricciardo,Red Bull,6,6,Finished,5,top_ten,top_ten
+2018,10,British Grand Prix,Kevin Magnussen,Haas F1 Team,7,7,Finished,9,top_ten,top_ten
+2018,10,British Grand Prix,Romain Grosjean,Haas F1 Team,8,8,Collision,R,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Charles Leclerc,Sauber,9,9,Tyre,R,outside_top_ten,top_ten
+2018,10,British Grand Prix,Esteban Ocon,Force India,10,10,Finished,7,top_ten,top_ten
+2018,10,British Grand Prix,Nico Hülkenberg,Renault,11,11,Finished,6,top_ten,top_ten
+2018,10,British Grand Prix,Sergio Pérez,Force India,12,12,Finished,10,top_ten,outside_top_ten
+2018,10,British Grand Prix,Fernando Alonso,McLaren,13,13,Finished,8,top_ten,outside_top_ten
+2018,10,British Grand Prix,Pierre Gasly,Toro Rosso,14,14,Finished,13,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Marcus Ericsson,Sauber,15,15,Accident,R,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Carlos Sainz,Renault,16,16,Collision,R,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Stoffel Vandoorne,McLaren,17,17,Finished,11,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Sergey Sirotkin,Williams,18,18,Finished,14,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Lance Stroll,Williams,19,19,Finished,12,outside_top_ten,outside_top_ten
+2018,10,British Grand Prix,Brendon Hartley,Toro Rosso,20,0,Power Unit,R,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Sebastian Vettel,Ferrari,1,1,Accident,R,outside_top_ten,podium
+2018,11,German Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,2,podium,podium
+2018,11,German Grand Prix,Kimi Räikkönen,Ferrari,3,3,Finished,3,podium,podium
+2018,11,German Grand Prix,Max Verstappen,Red Bull,4,4,Finished,4,top_ten,top_ten
+2018,11,German Grand Prix,Kevin Magnussen,Haas F1 Team,5,5,Finished,11,outside_top_ten,top_ten
+2018,11,German Grand Prix,Romain Grosjean,Haas F1 Team,6,6,Finished,6,top_ten,top_ten
+2018,11,German Grand Prix,Nico Hülkenberg,Renault,7,7,Finished,5,top_ten,top_ten
+2018,11,German Grand Prix,Carlos Sainz,Renault,8,8,Finished,12,outside_top_ten,top_ten
+2018,11,German Grand Prix,Charles Leclerc,Sauber,9,9,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Sergio Pérez,Force India,10,10,Finished,7,top_ten,outside_top_ten
+2018,11,German Grand Prix,Fernando Alonso,McLaren,11,11,Retired,16,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Sergey Sirotkin,Williams,12,12,Engine,R,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Marcus Ericsson,Sauber,13,13,Finished,9,top_ten,outside_top_ten
+2018,11,German Grand Prix,Lewis Hamilton,Mercedes,14,14,Finished,1,podium,top_ten
+2018,11,German Grand Prix,Daniel Ricciardo,Red Bull,15,20,Engine,R,outside_top_ten,top_ten
+2018,11,German Grand Prix,Esteban Ocon,Force India,16,15,Finished,8,top_ten,outside_top_ten
+2018,11,German Grand Prix,Pierre Gasly,Toro Rosso,17,16,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Brendon Hartley,Toro Rosso,18,17,Finished,10,top_ten,outside_top_ten
+2018,11,German Grand Prix,Lance Stroll,Williams,19,18,Engine,R,outside_top_ten,outside_top_ten
+2018,11,German Grand Prix,Stoffel Vandoorne,McLaren,20,19,Finished,13,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,12,Hungarian Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,5,top_ten,podium
+2018,12,Hungarian Grand Prix,Kimi Räikkönen,Ferrari,3,3,Finished,3,podium,podium
+2018,12,Hungarian Grand Prix,Sebastian Vettel,Ferrari,4,4,Finished,2,podium,top_ten
+2018,12,Hungarian Grand Prix,Carlos Sainz,Renault,5,5,+1 Lap,9,top_ten,top_ten
+2018,12,Hungarian Grand Prix,Pierre Gasly,Toro Rosso,6,6,Finished,6,top_ten,top_ten
+2018,12,Hungarian Grand Prix,Max Verstappen,Red Bull,7,7,Power loss,R,outside_top_ten,top_ten
+2018,12,Hungarian Grand Prix,Brendon Hartley,Toro Rosso,8,8,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Kevin Magnussen,Haas F1 Team,9,9,+1 Lap,7,top_ten,top_ten
+2018,12,Hungarian Grand Prix,Romain Grosjean,Haas F1 Team,10,10,+1 Lap,10,top_ten,top_ten
+2018,12,Hungarian Grand Prix,Fernando Alonso,McLaren,11,11,+1 Lap,8,top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Daniel Ricciardo,Red Bull,12,12,Finished,4,top_ten,top_ten
+2018,12,Hungarian Grand Prix,Nico Hülkenberg,Renault,13,13,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Marcus Ericsson,Sauber,14,14,+2 Laps,15,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Lance Stroll,Williams,15,15,+2 Laps,17,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Stoffel Vandoorne,McLaren,16,16,Gearbox,R,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Charles Leclerc,Sauber,17,17,Suspension,R,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Esteban Ocon,Force India,18,18,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Sergio Pérez,Force India,19,19,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,12,Hungarian Grand Prix,Sergey Sirotkin,Williams,20,20,+2 Laps,16,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,2,podium,podium
+2018,13,Belgian Grand Prix,Sebastian Vettel,Ferrari,2,2,Finished,1,podium,podium
+2018,13,Belgian Grand Prix,Esteban Ocon,Force India,3,3,Finished,6,top_ten,top_ten
+2018,13,Belgian Grand Prix,Sergio Pérez,Force India,4,4,Finished,5,top_ten,top_ten
+2018,13,Belgian Grand Prix,Romain Grosjean,Haas F1 Team,5,5,Finished,7,top_ten,top_ten
+2018,13,Belgian Grand Prix,Kimi Räikkönen,Ferrari,6,6,Brakes,R,outside_top_ten,podium
+2018,13,Belgian Grand Prix,Max Verstappen,Red Bull,7,7,Finished,3,podium,top_ten
+2018,13,Belgian Grand Prix,Daniel Ricciardo,Red Bull,8,8,Retired,R,outside_top_ten,top_ten
+2018,13,Belgian Grand Prix,Kevin Magnussen,Haas F1 Team,9,9,Finished,8,top_ten,top_ten
+2018,13,Belgian Grand Prix,Valtteri Bottas,Mercedes,10,19,Finished,4,top_ten,top_ten
+2018,13,Belgian Grand Prix,Pierre Gasly,Toro Rosso,11,10,Finished,9,top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Brendon Hartley,Toro Rosso,12,11,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Charles Leclerc,Sauber,13,12,Accident,R,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Marcus Ericsson,Sauber,14,13,+1 Lap,10,top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Nico Hülkenberg,Renault,15,20,Accident,R,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Carlos Sainz,Renault,16,14,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Fernando Alonso,McLaren,17,15,Accident,R,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Sergey Sirotkin,Williams,18,16,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Lance Stroll,Williams,19,17,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,13,Belgian Grand Prix,Stoffel Vandoorne,McLaren,20,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Kimi Räikkönen,Ferrari,1,1,Finished,2,podium,podium
+2018,14,Italian Grand Prix,Sebastian Vettel,Ferrari,2,2,Finished,4,top_ten,podium
+2018,14,Italian Grand Prix,Lewis Hamilton,Mercedes,3,3,Finished,1,podium,podium
+2018,14,Italian Grand Prix,Valtteri Bottas,Mercedes,4,4,Finished,3,podium,top_ten
+2018,14,Italian Grand Prix,Max Verstappen,Red Bull,5,5,Finished,5,top_ten,top_ten
+2018,14,Italian Grand Prix,Romain Grosjean,Haas F1 Team,6,6,Disqualified,D,outside_top_ten,top_ten
+2018,14,Italian Grand Prix,Carlos Sainz,Renault,7,7,Finished,8,top_ten,top_ten
+2018,14,Italian Grand Prix,Esteban Ocon,Force India,8,8,Finished,6,top_ten,top_ten
+2018,14,Italian Grand Prix,Pierre Gasly,Toro Rosso,9,9,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Lance Stroll,Williams,10,10,+1 Lap,9,top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Kevin Magnussen,Haas F1 Team,11,11,+1 Lap,16,outside_top_ten,top_ten
+2018,14,Italian Grand Prix,Sergey Sirotkin,Williams,12,12,+1 Lap,10,top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Fernando Alonso,McLaren,13,13,Engine,R,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Nico Hülkenberg,Renault,14,20,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Daniel Ricciardo,Red Bull,15,19,Engine,R,outside_top_ten,top_ten
+2018,14,Italian Grand Prix,Sergio Pérez,Force India,16,14,Finished,7,top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Charles Leclerc,Sauber,17,15,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Brendon Hartley,Toro Rosso,18,16,Brakes,R,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Marcus Ericsson,Sauber,19,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,14,Italian Grand Prix,Stoffel Vandoorne,McLaren,20,17,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,15,Singapore Grand Prix,Max Verstappen,Red Bull,2,2,Finished,2,podium,podium
+2018,15,Singapore Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,3,podium,podium
+2018,15,Singapore Grand Prix,Valtteri Bottas,Mercedes,4,4,Finished,4,top_ten,top_ten
+2018,15,Singapore Grand Prix,Kimi Räikkönen,Ferrari,5,5,Finished,5,top_ten,top_ten
+2018,15,Singapore Grand Prix,Daniel Ricciardo,Red Bull,6,6,Finished,6,top_ten,top_ten
+2018,15,Singapore Grand Prix,Sergio Pérez,Force India,7,7,+1 Lap,16,outside_top_ten,top_ten
+2018,15,Singapore Grand Prix,Romain Grosjean,Haas F1 Team,8,8,+1 Lap,15,outside_top_ten,top_ten
+2018,15,Singapore Grand Prix,Esteban Ocon,Force India,9,9,Collision,R,outside_top_ten,top_ten
+2018,15,Singapore Grand Prix,Nico Hülkenberg,Renault,10,10,+1 Lap,10,top_ten,top_ten
+2018,15,Singapore Grand Prix,Fernando Alonso,McLaren,11,11,Finished,7,top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Carlos Sainz,Renault,12,12,+1 Lap,8,top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Charles Leclerc,Sauber,13,13,+1 Lap,9,top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Marcus Ericsson,Sauber,14,14,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Pierre Gasly,Toro Rosso,15,15,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Kevin Magnussen,Haas F1 Team,16,16,+2 Laps,18,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Brendon Hartley,Toro Rosso,17,17,+1 Lap,17,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Stoffel Vandoorne,McLaren,18,18,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Sergey Sirotkin,Williams,19,19,+2 Laps,19,outside_top_ten,outside_top_ten
+2018,15,Singapore Grand Prix,Lance Stroll,Williams,20,20,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Valtteri Bottas,Mercedes,1,1,Finished,2,podium,podium
+2018,16,Russian Grand Prix,Lewis Hamilton,Mercedes,2,2,Finished,1,podium,podium
+2018,16,Russian Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,3,podium,podium
+2018,16,Russian Grand Prix,Kimi Räikkönen,Ferrari,4,4,Finished,4,top_ten,top_ten
+2018,16,Russian Grand Prix,Kevin Magnussen,Haas F1 Team,5,5,+1 Lap,8,top_ten,top_ten
+2018,16,Russian Grand Prix,Esteban Ocon,Force India,6,6,+1 Lap,9,top_ten,top_ten
+2018,16,Russian Grand Prix,Charles Leclerc,Sauber,7,7,Finished,7,top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Sergio Pérez,Force India,8,8,+1 Lap,10,top_ten,top_ten
+2018,16,Russian Grand Prix,Romain Grosjean,Haas F1 Team,9,9,+1 Lap,11,outside_top_ten,top_ten
+2018,16,Russian Grand Prix,Marcus Ericsson,Sauber,10,10,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Max Verstappen,Red Bull,11,19,Finished,5,top_ten,top_ten
+2018,16,Russian Grand Prix,Daniel Ricciardo,Red Bull,12,18,Finished,6,top_ten,top_ten
+2018,16,Russian Grand Prix,Pierre Gasly,Toro Rosso,13,17,Brakes,R,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Carlos Sainz,Renault,14,11,+2 Laps,17,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Nico Hülkenberg,Renault,15,12,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Brendon Hartley,Toro Rosso,16,20,Brakes,R,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Fernando Alonso,McLaren,17,16,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Sergey Sirotkin,Williams,18,13,+2 Laps,18,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Stoffel Vandoorne,McLaren,19,15,+2 Laps,16,outside_top_ten,outside_top_ten
+2018,16,Russian Grand Prix,Lance Stroll,Williams,20,14,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,17,Japanese Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,2,podium,podium
+2018,17,Japanese Grand Prix,Max Verstappen,Red Bull,3,3,Finished,3,podium,podium
+2018,17,Japanese Grand Prix,Kimi Räikkönen,Ferrari,4,4,Finished,5,top_ten,top_ten
+2018,17,Japanese Grand Prix,Romain Grosjean,Haas F1 Team,5,5,Finished,8,top_ten,top_ten
+2018,17,Japanese Grand Prix,Brendon Hartley,Toro Rosso,6,6,+1 Lap,13,outside_top_ten,top_ten
+2018,17,Japanese Grand Prix,Pierre Gasly,Toro Rosso,7,7,+1 Lap,11,outside_top_ten,top_ten
+2018,17,Japanese Grand Prix,Esteban Ocon,Force India,8,11,Finished,9,top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Sebastian Vettel,Ferrari,9,8,Finished,6,top_ten,top_ten
+2018,17,Japanese Grand Prix,Sergio Pérez,Force India,10,9,Finished,7,top_ten,top_ten
+2018,17,Japanese Grand Prix,Charles Leclerc,Sauber,11,10,Mechanical,R,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Kevin Magnussen,Haas F1 Team,12,12,Collision damage,R,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Carlos Sainz,Renault,13,13,+1 Lap,10,top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Lance Stroll,Williams,14,14,+1 Lap,17,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Daniel Ricciardo,Red Bull,15,15,Finished,4,top_ten,top_ten
+2018,17,Japanese Grand Prix,Nico Hülkenberg,Renault,16,16,Engine,R,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Sergey Sirotkin,Williams,17,17,+1 Lap,16,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Fernando Alonso,McLaren,18,18,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Stoffel Vandoorne,McLaren,19,19,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,17,Japanese Grand Prix,Marcus Ericsson,Sauber,20,20,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,3,podium,podium
+2018,18,United States Grand Prix,Sebastian Vettel,Ferrari,2,5,Finished,4,top_ten,top_ten
+2018,18,United States Grand Prix,Kimi Räikkönen,Ferrari,3,2,Finished,1,podium,podium
+2018,18,United States Grand Prix,Valtteri Bottas,Mercedes,4,3,Finished,5,top_ten,podium
+2018,18,United States Grand Prix,Daniel Ricciardo,Red Bull,5,4,Battery,R,outside_top_ten,top_ten
+2018,18,United States Grand Prix,Esteban Ocon,Force India,6,6,Disqualified,D,outside_top_ten,top_ten
+2018,18,United States Grand Prix,Nico Hülkenberg,Renault,7,7,Finished,6,top_ten,top_ten
+2018,18,United States Grand Prix,Romain Grosjean,Haas F1 Team,8,8,Collision damage,R,outside_top_ten,top_ten
+2018,18,United States Grand Prix,Charles Leclerc,Sauber,9,9,Collision damage,R,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Sergio Pérez,Force India,10,10,Finished,8,top_ten,top_ten
+2018,18,United States Grand Prix,Carlos Sainz,Renault,11,11,Finished,7,top_ten,outside_top_ten
+2018,18,United States Grand Prix,Kevin Magnussen,Haas F1 Team,12,12,Disqualified,D,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Pierre Gasly,Toro Rosso,13,19,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Brendon Hartley,Toro Rosso,14,20,+1 Lap,9,top_ten,outside_top_ten
+2018,18,United States Grand Prix,Max Verstappen,Red Bull,15,18,Finished,2,podium,top_ten
+2018,18,United States Grand Prix,Fernando Alonso,McLaren,16,13,Collision,R,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Sergey Sirotkin,Williams,17,14,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Lance Stroll,Williams,18,15,+2 Laps,14,outside_top_ten,outside_top_ten
+2018,18,United States Grand Prix,Marcus Ericsson,Sauber,19,16,+1 Lap,10,top_ten,outside_top_ten
+2018,18,United States Grand Prix,Stoffel Vandoorne,McLaren,20,17,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Daniel Ricciardo,Red Bull,1,1,Engine,R,outside_top_ten,podium
+2018,19,Mexican Grand Prix,Max Verstappen,Red Bull,2,2,Finished,1,podium,podium
+2018,19,Mexican Grand Prix,Lewis Hamilton,Mercedes,3,3,Finished,4,top_ten,podium
+2018,19,Mexican Grand Prix,Sebastian Vettel,Ferrari,4,4,Finished,2,podium,top_ten
+2018,19,Mexican Grand Prix,Valtteri Bottas,Mercedes,5,5,+1 Lap,5,top_ten,top_ten
+2018,19,Mexican Grand Prix,Kimi Räikkönen,Ferrari,6,6,Finished,3,podium,top_ten
+2018,19,Mexican Grand Prix,Nico Hülkenberg,Renault,7,7,+2 Laps,6,top_ten,top_ten
+2018,19,Mexican Grand Prix,Carlos Sainz,Renault,8,8,Suspension,R,outside_top_ten,top_ten
+2018,19,Mexican Grand Prix,Charles Leclerc,Sauber,9,9,+2 Laps,7,top_ten,top_ten
+2018,19,Mexican Grand Prix,Marcus Ericsson,Sauber,10,10,+2 Laps,9,top_ten,top_ten
+2018,19,Mexican Grand Prix,Esteban Ocon,Force India,11,11,+2 Laps,11,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Fernando Alonso,McLaren,12,12,Engine,R,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Sergio Pérez,Force India,13,13,Brakes,R,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Brendon Hartley,Toro Rosso,14,14,+2 Laps,14,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Pierre Gasly,Toro Rosso,15,20,+2 Laps,10,top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Romain Grosjean,Haas F1 Team,16,18,+3 Laps,16,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Stoffel Vandoorne,McLaren,17,15,+2 Laps,8,top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Kevin Magnussen,Haas F1 Team,18,16,+2 Laps,15,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Lance Stroll,Williams,19,17,+2 Laps,12,outside_top_ten,outside_top_ten
+2018,19,Mexican Grand Prix,Sergey Sirotkin,Williams,20,19,+2 Laps,13,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,20,Brazilian Grand Prix,Sebastian Vettel,Ferrari,2,2,Finished,6,top_ten,podium
+2018,20,Brazilian Grand Prix,Valtteri Bottas,Mercedes,3,3,Finished,5,top_ten,podium
+2018,20,Brazilian Grand Prix,Kimi Räikkönen,Ferrari,4,4,Finished,3,podium,top_ten
+2018,20,Brazilian Grand Prix,Max Verstappen,Red Bull,5,5,Finished,2,podium,top_ten
+2018,20,Brazilian Grand Prix,Daniel Ricciardo,Red Bull,6,11,Finished,4,top_ten,top_ten
+2018,20,Brazilian Grand Prix,Marcus Ericsson,Sauber,7,6,Collision,R,outside_top_ten,top_ten
+2018,20,Brazilian Grand Prix,Charles Leclerc,Sauber,8,7,Finished,7,top_ten,top_ten
+2018,20,Brazilian Grand Prix,Romain Grosjean,Haas F1 Team,9,8,Finished,8,top_ten,top_ten
+2018,20,Brazilian Grand Prix,Pierre Gasly,Toro Rosso,10,9,+1 Lap,13,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Kevin Magnussen,Haas F1 Team,11,10,Finished,9,top_ten,top_ten
+2018,20,Brazilian Grand Prix,Sergio Pérez,Force India,12,12,+1 Lap,10,top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Esteban Ocon,Force India,13,18,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Nico Hülkenberg,Renault,14,13,Overheating,R,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Sergey Sirotkin,Williams,15,14,+2 Laps,16,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Carlos Sainz,Renault,16,15,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Brendon Hartley,Toro Rosso,17,16,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Fernando Alonso,McLaren,18,17,+2 Laps,17,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Lance Stroll,Williams,19,19,+2 Laps,18,outside_top_ten,outside_top_ten
+2018,20,Brazilian Grand Prix,Stoffel Vandoorne,McLaren,20,20,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Lewis Hamilton,Mercedes,1,1,Finished,1,podium,podium
+2018,21,Abu Dhabi Grand Prix,Valtteri Bottas,Mercedes,2,2,Finished,5,top_ten,podium
+2018,21,Abu Dhabi Grand Prix,Sebastian Vettel,Ferrari,3,3,Finished,2,podium,podium
+2018,21,Abu Dhabi Grand Prix,Kimi Räikkönen,Ferrari,4,4,Power loss,R,outside_top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Daniel Ricciardo,Red Bull,5,5,Finished,4,top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Max Verstappen,Red Bull,6,6,Finished,3,podium,top_ten
+2018,21,Abu Dhabi Grand Prix,Romain Grosjean,Haas F1 Team,7,7,+1 Lap,9,top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Charles Leclerc,Sauber,8,8,Finished,7,top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Esteban Ocon,Force India,9,9,Engine,R,outside_top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Nico Hülkenberg,Renault,10,10,Collision,R,outside_top_ten,top_ten
+2018,21,Abu Dhabi Grand Prix,Carlos Sainz,Renault,11,11,Finished,6,top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Marcus Ericsson,Sauber,12,12,Power loss,R,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Kevin Magnussen,Haas F1 Team,13,13,+1 Lap,10,top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Sergio Pérez,Force India,14,14,Finished,8,top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Fernando Alonso,McLaren,15,15,+1 Lap,11,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Brendon Hartley,Toro Rosso,16,16,+1 Lap,12,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Pierre Gasly,Toro Rosso,17,17,Engine,R,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Stoffel Vandoorne,McLaren,18,18,+1 Lap,14,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Sergey Sirotkin,Williams,19,19,+1 Lap,15,outside_top_ten,outside_top_ten
+2018,21,Abu Dhabi Grand Prix,Lance Stroll,Williams,20,20,+1 Lap,13,outside_top_ten,outside_top_ten

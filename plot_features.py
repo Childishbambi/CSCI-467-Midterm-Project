@@ -1,10 +1,10 @@
 """Feature importance plots for the CSCI 467 F1 tree models.
  
-Reads the importance CSVs written by train_tree_models.py and saves one bar
+Reads the importance CSVs written by train_random_forest_extra_trees.py and saves one bar
 chart per model.
  
 Usage:
-    python3 plot_feature_importance.py
+    python3 plot_features.py
 """
  
 from pathlib import Path
@@ -38,5 +38,3 @@ def main() -> None:
  
 if __name__ == "__main__":
     main()
- 
-Claude finished the response

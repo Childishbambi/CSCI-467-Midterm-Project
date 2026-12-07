@@ -5,8 +5,8 @@ on the training seasons only, and selects hyperparameters by development
 macro-F1.
  
 Usage:
-    python3 train_tree_models.py                 # train and dev
-    python3 train_tree_models.py --include-test  # final evaluation only
+    python3 train_random_forest_extra_trees.py                 # train and dev
+    python3 train_random_forest_extra_trees.py --include-test  # final evaluation only
 """
  
 import argparse
