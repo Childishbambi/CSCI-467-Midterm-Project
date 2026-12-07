@@ -20,7 +20,8 @@ TRAIN_END_YEAR = 2017
 DEV_YEAR = 2018
 TEST_START_YEAR = 2019
 FORM_WINDOW = 5
-OUTPUT_DIR = Path("f1_feature_output")
+# Write beside the modeling scripts, which read the split CSVs from the repo root.
+OUTPUT_DIR = Path(__file__).resolve().parent
 
 
 def target_label(position_text: object) -> str:
@@ -141,6 +142,35 @@ def add_circuit_history(results: pd.DataFrame) -> pd.DataFrame:
         how="left",
         validate="many_to_one",
     )
+
+    # Calculate the historical circuit DNF rate at race level before merging it
+    # back onto driver rows. Shifting the cumulative totals by one event ensures
+    # that every driver in a race receives the same value and that the current
+    # race cannot leak into its own feature.
+    circuit_event = (
+        d.groupby(["season", "round", "circuitId"], as_index=False)
+        .agg(
+            circuit_event_dnfs=("is_dnf", "sum"),
+            circuit_event_entries=("driverId", "size"),
+        )
+        .sort_values(["season", "round"])
+    )
+    circuit_group = circuit_event.groupby("circuitId", sort=False)
+    prior_dnfs = circuit_group["circuit_event_dnfs"].transform(
+        lambda x: x.cumsum().shift()
+    )
+    prior_entries = circuit_group["circuit_event_entries"].transform(
+        lambda x: x.cumsum().shift()
+    )
+    circuit_event["circuit_dnf_rate_before"] = prior_dnfs / prior_entries
+    d = d.merge(
+        circuit_event[
+            ["season", "round", "circuitId", "circuit_dnf_rate_before"]
+        ],
+        on=["season", "round", "circuitId"],
+        how="left",
+        validate="many_to_one",
+    )
     return d
 
 
@@ -209,7 +239,7 @@ def main(data_dir: Path) -> None:
         "constructor_recent_top10_rate", "constructor_recent_podium_rate",
         "constructor_recent_dnf_rate", "driver_circuit_starts_before",
         "driver_circuit_avg_finish_before", "driver_circuit_avg_points_before",
-        "constructor_circuit_avg_finish_before",
+        "constructor_circuit_avg_finish_before", "circuit_dnf_rate_before",
     ]
     data = qualifying.merge(
         results[result_feature_columns],
@@ -229,6 +259,19 @@ def main(data_dir: Path) -> None:
     data["dateOfBirth"] = pd.to_datetime(data["dateOfBirth"])
     data["driver_age"] = (
         (data["race_date"] - data["dateOfBirth"]).dt.days / 365.25
+    )
+
+    # Both values are available after qualifying and before the race. A positive
+    # change means the driver starts farther back than their qualifying result;
+    # a negative change means they move forward because of another grid penalty.
+    data["grid_position_change"] = data["grid"] - data["qualifying_position"]
+    data["grid_penalty_flag"] = (
+        data["grid_position_change"].fillna(0) != 0
+    ).astype(int)
+
+    # LightGBM/LambdaMART uses this identifier to group drivers from one race.
+    data["race_group_id"] = (
+        data["season"].astype(str) + "_" + data["round"].astype(str)
     )
     data["target_class"] = data["positionText"].map(target_label)
     data = data[data["season"].between(START_YEAR, END_YEAR)].copy()
