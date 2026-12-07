@@ -1,15 +1,22 @@
-# CSCI 467 F1 Midterm: Person A Data Package
+# CSCI 467 F1 Final Report: Data and Features
+
+## Raw dataset
+
+Download or clone the public dataset from:
+
+https://github.com/muharsyad/formula-one-datasets
 
 ## Run the pipeline
 
-Keep `build_f1_feature_dataset.py` beside the downloaded dataset folder, then run:
+From the repository root, pass the path to the downloaded dataset folder:
 
 ```bash
-python3 build_f1_feature_dataset.py formula-one-datasets-main
+python3 build_f1_feature_dataset.py /path/to/formula-one-datasets-main
 ```
 
-This creates `f1_feature_output/` containing the full dataset, chronological
-train/dev/test files, and the report-ready split/class counts.
+This writes the full dataset, chronological train/dev/test files, and
+`split_class_counts.csv` to the repository root, where the modeling scripts
+expect to find them.
 
 ## Current chronological split
 
@@ -36,6 +43,9 @@ group changes them, edit the constants at the top of the script and rerun it.
 - Driver rolling five-race finish, points, top-ten, podium, and DNF statistics
 - Constructor rolling five-race finish, points, top-ten, podium, and DNF statistics
 - Driver and constructor circuit-history statistics
+- Historical circuit DNF rate, calculated from prior races at that circuit
+- Grid-position change and a grid-penalty indicator
+- `race_group_id`, which groups all drivers in the same race for ranking models
 - Driver experience and age
 - Circuit ID, location, country, latitude, and longitude
 
@@ -44,6 +54,20 @@ group changes them, edit the constants at the top of the script and rerun it.
 Every rolling or cumulative feature is shifted by one race. Current-race
 `position`, `positionText`, `points`, and `status` are retained only for the
 target and error analysis; teammates must not include them in model inputs.
+The circuit DNF feature is first aggregated to one row per race and then shifted,
+so no driver can see any result from the race being predicted.
+
+## Validate the generated files
+
+After rebuilding, run:
+
+```bash
+python3 validate_f1_features.py
+```
+
+The validator checks the expected split sizes and class counts, duplicate rows,
+race grouping, new feature columns, and within-race consistency of the circuit
+DNF history.
 
 ## Missing values
 
